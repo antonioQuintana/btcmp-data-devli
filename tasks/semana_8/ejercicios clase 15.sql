@@ -1,5 +1,4 @@
-/*exploracion de northwind*/
---1. listar todos los clientes
+--1. listar clientes
 select * from customers;
 
 --2. nombre de producto y precio unitario
